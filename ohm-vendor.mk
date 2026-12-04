@@ -6,6 +6,10 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/amlogic/ohm
 
 PRODUCT_COPY_FILES += \
+    vendor/amlogic/ohm/proprietary/product/etc/permissions/com.google.android.apps.mediashell.vp9_mirror.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.android.apps.mediashell.vp9_mirror.xml \
+    vendor/amlogic/ohm/proprietary/product/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml \
+    vendor/amlogic/ohm/proprietary/product/etc/permissions/nrdp.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/nrdp.xml \
+    vendor/amlogic/ohm/proprietary/product/etc/sysconfig/google_refplus.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/google_refplus.xml \
     vendor/amlogic/ohm/proprietary/product/etc/sysconfig/netflix.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/netflix.xml \
     vendor/amlogic/ohm/proprietary/recovery/root/system/etc/mesondisplay.cfg:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/mesondisplay.cfg \
     vendor/amlogic/ohm/proprietary/vendor/etc/bluetooth/qca6174/ar3k/nvm_tlv_3.2.bin:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/qca6174/ar3k/nvm_tlv_3.2.bin \
@@ -17,6 +21,9 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/ohm/proprietary/vendor/etc/init/dvb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dvb.rc \
     vendor/amlogic/ohm/proprietary/vendor/etc/mesondisplay.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/mesondisplay.cfg \
     vendor/amlogic/ohm/proprietary/vendor/etc/permissions/android.hardware.hardware_keystore.amlogic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.hardware_keystore.amlogic.xml \
+    vendor/amlogic/ohm/proprietary/vendor/etc/permissions/android.software.farfield.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.farfield.xml \
+    vendor/amlogic/ohm/proprietary/vendor/etc/permissions/com.google.android.feature.fastpair.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.google.android.feature.fastpair.xml \
+    vendor/amlogic/ohm/proprietary/vendor/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.google.android.tv.photos_video_plane.JPEG.xml \
     vendor/amlogic/ohm/proprietary/vendor/etc/permissions/droidlogic.software.netflix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/droidlogic.software.netflix.xml \
     vendor/amlogic/ohm/proprietary/vendor/lib/firmware/athwlan.bin:$(TARGET_COPY_OUT_VENDOR)/lib/firmware/athwlan.bin \
     vendor/amlogic/ohm/proprietary/vendor/lib/firmware/aucpu_fw.bin:$(TARGET_COPY_OUT_VENDOR)/lib/firmware/aucpu_fw.bin \
